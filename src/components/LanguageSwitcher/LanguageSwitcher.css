@@ -1,0 +1,28 @@
+.language-switcher {
+  display: flex;
+  gap: 2px;
+  background: var(--color-border-light);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+}
+
+.language-switcher__btn {
+  padding: var(--space-xs) var(--space-sm);
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: all var(--transition);
+}
+
+.language-switcher__btn:hover {
+  color: var(--color-text);
+}
+
+.language-switcher__btn--active {
+  background: var(--color-surface);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
