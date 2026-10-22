@@ -8,6 +8,7 @@ export type ProjectStatus = (typeof ProjectStatus)[keyof typeof ProjectStatus];
 export const Department = {
   Dynamics: "dynamics",
   PowerPlatform: "powerplatform",
+  DynamicsPowerPlatform: "dynamicspp",
 } as const;
 export type Department = (typeof Department)[keyof typeof Department];
 

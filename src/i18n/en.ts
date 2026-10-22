@@ -63,6 +63,7 @@ const en: Record<string, string> = {
 
   "dept.dynamics": "Dynamics",
   "dept.powerplatform": "Power Platform",
+  "dept.dynamicspp": "D365 & Power Platform",
 
   "projectStatus.active": "Active",
   "projectStatus.planned": "Planned",
