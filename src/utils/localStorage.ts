@@ -1,7 +1,7 @@
 import type { TeamMember, Project, Allocation } from "@/types";
 
 const STORAGE_KEY = "team-capacity-state";
-const STORAGE_VERSION = 1;
+const STORAGE_VERSION = 3;
 
 interface StoredState {
   version: number;

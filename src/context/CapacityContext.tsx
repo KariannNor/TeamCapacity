@@ -8,7 +8,7 @@ import {
 } from "react";
 import type { ReactNode } from "react";
 import type { TeamMember, Project, Allocation, ViewId } from "@/types";
-import { DEMO_MEMBERS, DEMO_PROJECTS, DEMO_ALLOCATIONS } from "@/data/demoData";
+import { INITIAL_MEMBERS, INITIAL_PROJECTS, INITIAL_ALLOCATIONS } from "@/data";
 import { saveState, loadState, clearState } from "@/utils/localStorage";
 
 interface CapacityContextValue {
@@ -48,9 +48,9 @@ function loadInitialState() {
     };
   }
   return {
-    members: DEMO_MEMBERS,
-    projects: DEMO_PROJECTS,
-    allocations: DEMO_ALLOCATIONS,
+    members: INITIAL_MEMBERS,
+    projects: INITIAL_PROJECTS,
+    allocations: INITIAL_ALLOCATIONS,
   };
 }
 
@@ -113,9 +113,9 @@ export function CapacityProvider({ children }: { children: ReactNode }) {
 
   const resetToDemo = useCallback(() => {
     clearState();
-    setMembers(DEMO_MEMBERS);
-    setProjects(DEMO_PROJECTS);
-    setAllocations(DEMO_ALLOCATIONS);
+    setMembers(INITIAL_MEMBERS);
+    setProjects(INITIAL_PROJECTS);
+    setAllocations(INITIAL_ALLOCATIONS);
   }, []);
 
   const value = useMemo(

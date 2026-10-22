@@ -179,7 +179,7 @@ function MemberForm({ initial, onSave, onCancel }: MemberFormProps) {
   const { t } = useTranslation();
   const [name, setName] = useState(initial?.name ?? "");
   const [role, setRole] = useState(initial?.role ?? "");
-  const [department, setDepartment] = useState<Department>(initial?.department ?? Department.Development);
+  const [department, setDepartment] = useState<Department>(initial?.department ?? Department.Dynamics);
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();

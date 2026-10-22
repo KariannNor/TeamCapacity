@@ -61,11 +61,8 @@ const nb: Record<string, string> = {
   "status.critical": "Overallokert",
   "status.underutilized": "Underutnyttet",
 
-  "dept.development": "Utvikling",
-  "dept.design": "Design",
-  "dept.management": "Ledelse",
-  "dept.qa": "QA",
-  "dept.data": "Data",
+  "dept.dynamics": "Dynamics",
+  "dept.powerplatform": "Power Platform",
 
   "projectStatus.active": "Aktiv",
   "projectStatus.planned": "Planlagt",

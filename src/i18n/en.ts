@@ -61,11 +61,8 @@ const en: Record<string, string> = {
   "status.critical": "Over-allocated",
   "status.underutilized": "Under-utilized",
 
-  "dept.development": "Development",
-  "dept.design": "Design",
-  "dept.management": "Management",
-  "dept.qa": "QA",
-  "dept.data": "Data",
+  "dept.dynamics": "Dynamics",
+  "dept.powerplatform": "Power Platform",
 
   "projectStatus.active": "Active",
   "projectStatus.planned": "Planned",

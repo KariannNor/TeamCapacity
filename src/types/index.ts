@@ -6,11 +6,8 @@ export const ProjectStatus = {
 export type ProjectStatus = (typeof ProjectStatus)[keyof typeof ProjectStatus];
 
 export const Department = {
-  Development: "development",
-  Design: "design",
-  Management: "management",
-  QA: "qa",
-  Data: "data",
+  Dynamics: "dynamics",
+  PowerPlatform: "powerplatform",
 } as const;
 export type Department = (typeof Department)[keyof typeof Department];
 
